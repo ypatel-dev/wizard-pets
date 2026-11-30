@@ -9,7 +9,7 @@ import {
 } from './characters.js';
 
 import { createMovement } from './animation/movement.js';
-import { createBehavior } from './animation/interactions.js';
+import { createBehavior } from './animation/behavior.js';
 import { startAnimation } from './animation/engine.js';
 import { createDirector, updateDirector } from './animation/interactions.js';
 
