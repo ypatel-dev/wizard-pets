@@ -1,4 +1,4 @@
-/Created by Yesha Patel on 11/20/26
+//Created by Yesha Patel on 11/20/26
 
 import { CHARACTER_WIDTH } from '../characters.js';
 
