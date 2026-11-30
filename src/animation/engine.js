@@ -1,6 +1,6 @@
 // Created by Yesha Patel
 import {updateMovement} from './movement.js';
-import {updateBehavior} from './behavior.js';
+import {updateBehavior} from './interactions.js';
 
 // onUpdate (optional) runs every frame before the characters move.
 // The director uses it to make the characters interact.

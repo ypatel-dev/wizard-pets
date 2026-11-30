@@ -1,4 +1,3 @@
-
 // Created by Yesha Patel
 
 const { app, BrowserWindow, screen } = require('electron');
